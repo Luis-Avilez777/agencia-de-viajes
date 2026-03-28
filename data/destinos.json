@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Torres del Paine",
+    "precio": 1200,
+    "descripcion": "Paisajes increíbles en la Patagonia.",
+    "imagen": "/img/torres.jpg"
+  },
+  {
+    "nombre": "Machu Picchu",
+    "precio": 900,
+    "descripcion": "La ciudad perdida de los incas.",
+    "imagen": "/img/machu.jpg"
+  },
+  {
+    "nombre": "Amazonas",
+    "precio": 800,
+    "descripcion": "Aventura extrema en la selva.",
+    "imagen": "/img/amazonas.jpg"
+  },
+  {
+    "nombre": "Cancún",
+    "precio": 600,
+    "descripcion": "Playas paradisíacas.",
+    "imagen": "/img/cancun.jpg"
+  }
+]

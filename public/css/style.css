@@ -1,0 +1,171 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('/img/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+
+
+.hero {
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 3em;
+}
+
+.hero a {
+  background: orange;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* CONTACTO */
+.contacto {
+  background: rgba(0,0,0,0.6);
+  padding: 10px;
+}
+
+/* CATEGORÍAS */
+.categorias {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.categorias span {
+  background: orange;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+
+.usuarios-section {
+  padding: 60px 0;
+}
+
+
+.usuarios {
+  background: white;
+  width: 80%;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+.usuarios div {
+  text-align: center;
+  width: 150px;
+  color: black;
+}
+
+
+.usuarios img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+
+.usuarios p {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+
+.contenedor-destinos {
+  width: 90%;
+  margin: auto;
+}
+
+/* TARJETAS DESTINOS */
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+
+.card img {
+  width: 120px;
+  border-radius: 10px;
+}
+
+/* INFO DESTINOS */
+.card div {
+  text-align: left;
+}
+
+/* FORMULARIO */
+.form-container {
+  background: white;
+  width: 40%;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  color: black;
+}
+
+/* INPUTS */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* BOTÓN */
+button {
+  background: orange;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* GRACIAS */
+.gracias-container {
+  background: white;
+  width: 40%;
+  margin: 100px auto;
+  padding: 40px;
+  border-radius: 15px;
+  color: black;
+}
+
+/* BOTONES */
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back {
+  display: inline-block;
+  margin: 10px;
+}
